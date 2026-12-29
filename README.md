@@ -2,7 +2,7 @@
 
 A workbook-style analytics dashboard that checks a CSV for problems, fixes the safe ones, and charts the result.
 
-**Live demo:** LIVE_URL
+**Live demo:** https://datapulse-sooty.vercel.app
 
 This is a portfolio project. The three sample files are generated and contain no real people or sales. **Files are processed in the browser and never uploaded**, so there is no backend.
 
