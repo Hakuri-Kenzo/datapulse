@@ -50,7 +50,7 @@ export function useFacts({ ws, analysis, roles, view }: SheetProps) {
   }, [ws.data, analysis.profiles, roles, view]);
 }
 
-const select = `${inputClass} w-auto max-w-full`;
+const select = `${inputClass} w-auto! max-w-full`;
 
 export function Controls(props: SheetProps & { groups: string[]; span: Range | null }) {
   const { ws, analysis, roles, view, setView, groups, span } = props;
