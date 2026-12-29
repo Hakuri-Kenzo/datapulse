@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import "./base.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --color-paper: #f3f6f3;
+  --color-surface: #ffffff;
+  --color-ink: #14211a;
+  --color-muted: #55645b;
+  --color-line: #d8e0da;
+  --color-line-strong: #87968d;
+  --color-wash: #e8eeea;
+  --color-accent: #0b6b38;
+  --color-accent-strong: #07502a;
+  --color-on-accent: #ffffff;
+  --color-danger: #b3261e;
+  --color-flag: #ffe3a3;
+  --color-flag-ink: #4a3200;
+  --color-s1: #0b8a45;
+  --color-s2: #257de0;
+  --color-s3: #f47230;
+  --color-s4: #6a4ce2;
+  --font-display: "Instrument Sans Variable", system-ui, sans-serif;
+  --font-body: "Instrument Sans Variable", system-ui, sans-serif;
+  --radius-control: 0.3rem;
+  --radius-panel: 0.3rem;
+}
+
+:root { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: #0f1613;
+  --color-surface: #17201b;
+  --color-ink: #e6eee9;
+  --color-muted: #9db0a5;
+  --color-line: #2a3831;
+  --color-line-strong: #64776c;
+  --color-wash: #202c26;
+  --color-accent: #4fcf87;
+  --color-accent-strong: #7be0a7;
+  --color-on-accent: #06210f;
+  --color-danger: #ff8d83;
+  --color-flag: #5b4414;
+  --color-flag-ink: #ffe9b8;
+  --color-s1: #18a558;
+  --color-s2: #338ced;
+  --color-s3: #e76624;
+  --color-s4: #9887ef;
+}
+
+h1, h2, h3 { font-weight: 600; line-height: 1.1; letter-spacing: -0.022em; }
+
+/* Printing the report leaves only the report. */
+@media print {
+  :root { --color-paper: #fff; --color-surface: #fff; }
+  .no-print { display: none !important; }
+  .print-page { padding: 0 !important; }
+}
